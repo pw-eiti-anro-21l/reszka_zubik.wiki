@@ -73,6 +73,9 @@ W celu zakończenia pracy programu należy wrócić do okienka terminala, z któ
 ### MECHANIZM KOMUNIKACJI
 
 Mechanizm komunikacji zarówno dla paczki py_motion, jak i dla paczki lab1_ereszka jest identyczny. Stworzony Publisher (w paczce py_motion) o nazwie my_pub (w paczce lab1_ereszka) publisher wysyła widomości na temacie /cmd_vel do Subscriber'a, którym jest węzeł turtlesim. W ten sposób odbywa się komunikacja między tymi dwoma węzłami i prędkościowe sterowanie żółwiem.
+
+Graf węzłów dla paczki py_motion wykonany przez program rqt
+![](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/main/wiki_images/schemat_ROS_lab1.png)
 ***
 
 
