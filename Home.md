@@ -76,6 +76,9 @@ Mechanizm komunikacji zarówno dla paczki py_motion, jak i dla paczki lab1_eresz
 
 Graf węzłów dla paczki py_motion wykonany przez program rqt
 ![](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/main/wiki_images/schemat_ROS_lab1.png)
+
+Graf węzłów dla lab1_ereszka:
+![](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/main/wiki_images/rosgraph_lab1.png)
 ***
 
 
