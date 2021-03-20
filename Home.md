@@ -58,7 +58,7 @@ Po zatwierdzeniu tej komendy powinny pojawić się dwa terminale. Jeden odpowied
 
 **(Z)**
 
-> ros2 param set /my_pub [np. my_parameter_up] j
+> ros2 param set /my_pub <parametr> <wartość>
 
 **(E)**
 
@@ -70,7 +70,9 @@ Po zatwierdzeniu tej komendy powinny pojawić się dwa terminale. Jeden odpowied
 
 W celu zakończenia pracy programu należy wrócić do okienka terminala, z którego uruchamialiśmy system i użyć skrótu klawiszowego Ctrl+C.
 
+### MECHANIZM KOMUNIKACJI
 
+Mechanizm komunikacji zarówno dla paczki py_motion, jak i dla paczki lab1_ereszka jest identyczny. Stworzony Publisher (w paczce py_motion) o nazwie my_pub (w paczce lab1_ereszka) publisher wysyła widomości na temacie /cmd_vel do Subscriber'a, którym jest węzeł turtlesim. W ten sposób odbywa się komunikacja między tymi dwoma węzłami i prędkościowe sterowanie żółwiem.
 ***
 
 
