@@ -58,11 +58,11 @@ Po zatwierdzeniu tej komendy powinny pojawić się dwa terminale. Jeden odpowied
 
 **(Z)**
 
-> ros2 param set /my_pub <parametr> <wartość>
+> ros2 param set /my_pub {parametr} {wartość}
 
 **(E)**
 
-> ros2 param set publisher <parametr> <wartość> 
+> ros2 param set publisher {parametr} {wartość}
 
 **(E)** należy następnie przejść do terminala węzła _publisher_ oraz kliknąć 2 razy dowolny klawisz. (wynika to z działania biblioteki curses)
 
