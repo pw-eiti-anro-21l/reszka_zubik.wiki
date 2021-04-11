@@ -3,16 +3,16 @@
 Celem zadania nr 2 było zamodelowanie i wizualizacja robota o zadanych parametrach DH.
 
 ### Ogólna struktura pakietu
-W ramach zadania laboratoryjnego nr 2 stworzyłyśmy pakiet urdf_tutorial. W pakiecie znajdują się: 
+W ramach zadania laboratoryjnego nr 2 stworzyłyśmy pakiet urdf_lab2. W pakiecie znajdują się: 
 * folder launch, w którym utorzyłyśmy trzy pliki roslaunch odpowiadające kolejno demo.launch.py za uruchomienie robota z nieruchomymi stawami, demomove.launch.py za uruchomienie robota z ruchomymi stawami i rviz.launch.py za uruchamianie programu RViz
-* folder urdf, w którym znajduje się plik rviz (r2d2.rviz) oraz pliki xacro.xml tworzące robota ze stawami nieruchomymi (urdf.xacro.xml) i robota ze stawami ruchomymi (urdfmove.xacro.xml), 
-* folder urdf_tutorial, w którym znajdują się pliki pythonowe state_publisher odpowiadający za sterowanie robotem z ruchomymi stawami i dh_converter odpowiadający za konwersję parametrów z notacji Denavita-Hartenberga zapisanych w pliku json do pliku yaml.
+* folder urdf, w którym znajduje się plik rviz (manip.rviz) oraz pliki xacro.xml tworzące robota ze stawami nieruchomymi (manip.xacro.xml) i robota ze stawami ruchomymi (manipmove.xacro.xml), 
+* folder urdf_lab2, w którym znajdują się pliki pythonowe state_publisher odpowiadający za sterowanie robotem z ruchomymi stawami i dh_converter odpowiadający za konwersję parametrów z notacji Denavita-Hartenberga zapisanych w pliku json do pliku yaml.
 
 ### Instrukcja uruchomienia
-W celu uruchomienia systemu należy pobrać paczkę urdf_tutorial do katalogu roboczego z repozytorium gitlab.
+W celu uruchomienia systemu należy pobrać paczkę urdf_tutorial do katalogu roboczego z repozytorium github.
 Następnie  należy wykonać poniższą komendę w katalogu roboczym:
 
-> colcon build --symlink-install --packages-select urdf_tutorial
+> colcon build --symlink-install --packages-select urdf_lab2
 > source install/setup.bash
 
 Uruchomić program RViz w celu wizualizacji zaprojektowanego robota przy pomocy komendy:
@@ -25,12 +25,12 @@ W zależności od tego, czy chcemy uruchomić robota z nieruchomymi stawami, czy
 komendy wywołujące robota z nieruchomymi stawami:
 
 > source install/setup.bash <br>
-> ros2 launch urdf_tutorial demo.launch.py
+> ros2 launch urdf_lab2 demo.launch.py
 
 komendy wywołujące robota z ruchomymi stawami:
 
 > source install/setup.bash <br>
-> ros2 launch urdf_tutorial demomove.launch.py
+> ros2 launch urdf_lab2 demomove.launch.py
 
 Po zatwierdzeniu tych komend klaiwszem Enter robot powinien być widoczny w programie RViz, operacje te można wyłączać za pomocą skrótu klawiszowego ctrl+C i włączać kolejno po sobie
 
@@ -38,7 +38,7 @@ Po zatwierdzeniu tych komend klaiwszem Enter robot powinien być widoczny w prog
 
 Wykonane przez nas testy polegały na przykładaniu do skonstruowanego robota, w szczególności do jego poszczególnych członów, sił o różnych wartościach, także okresowo zmiennych. Kolejnym etapem testowania modelu stworzonego robota było zmienianie jego parametrów w macierzy jednorodnej znajdującej się w pliku dh.json. Polegało to na zmianie długości poszczególnych członów robota i sprawdzaniu, czy robot nadal będzie poruszał się zgodnie z oczekiwaniami. Ostatnim testem weryfikującym poprawność działania mechanizmu komunikacji było sprawdzenie grafu węzłów i tematów na jakich one publikują wiadomość przy użyciu programu rqt.
 
-### Opis struktury systemu wraz z użytymi mechanizmami komunikacji (UPDATE)
+### Opis struktury systemu wraz z użytymi mechanizmami komunikacji
 
 
 ### Schemat struktury manipulatora
