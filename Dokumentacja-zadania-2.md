@@ -1,38 +1,38 @@
-W ramach repozytorium na serwerze GitHub z własnym pakietem dodajemy wiki z opisem plików źródłowych, instrukcją jak uruchomić system opisany w pliku roslaunch oraz przebiegiem testów.
-Dodatkowo tradycyjnie schemat i opis struktury systemu wraz z użytymi mechanizmami komunikacji oraz schemat struktury manipulatora zawartej w plikach URDF.
-Dokumentację uzupełniamy opisem testów. Właściwe jest użycie m.in. narzędzi takich jak rqt_plot do utworzenia wykresów przebiegów zmiennych na kanałach komunikacyjnych np. JointState, czy też tf. 
-
 ### Cel zadania
 
 Celem zadania nr2 było zamodelowanie i wizualizacja robota o zadanych parametrach DH.
 
 ### Ogólna struktura pakietu
 W ramach zadania laboratoryjnego nr 2 stworzyłyśmy pakiet urdf_tutorial. W pakiecie znajdują się: 
-* folder launch, w którym utorzyłyśmy dwa pliki roslaunch odpowiadające za uruchamianie kolejno demo.launch.py za uruchomienie robota z nieruchomymi stawami i demomove.launch.py za uruchomienie robota z ruchomymi stawami, 
+* folder launch, w którym utorzyłyśmy trzy pliki roslaunch odpowiadające kolejno demo.launch.py za uruchomienie robota z nieruchomymi stawami, demomove.launch.py za uruchomienie robota z ruchomymi stawami i rviz.launch.py za uruchamianie programu RViz
 * folder urdf, w którym znajduje się plik rviz (r2d2.rviz) oraz pliki xacro.xml tworzące robota ze stawami nieruchomymi (urdf.xacro.xml) i robota ze stawami ruchomymi (urdfmove.xacro.xml), 
 * folder urdf_tutorial, w którym znajdują się pliki pythonowe state_publisher odpowiadający za sterowanie robotem z ruchomymi stawami i dh_converter odpowiadający za konwersję parametrów z notacji Denavita-Hartenberga zapisanych w pliku json do pliku yaml.
 
 ### Instrukcja uruchomienia (UPDATE)
 W celu uruchomienia systemu należy pobrać paczkę urdf_tutorial do katalogu roboczego z repozytorium gitlab
 Następnie  należy wykonać poniższą komendę w katalogu roboczym:
+
 > colcon build --symlink-install --packages-select urdf_tutorial
 > source install/setup.bash
 
-W zależności od tego, czy chcemy uruchomić robota z nieruchomymi stawami, czy ruchomymi kolejno wykonujemy
-komenda wywołująca robota z nieruchomymi stawami:
+Uruchomić program RViz w celu wizualizacji zaprojektowanego robota przy pomocy komendy:
 
+> ros2 launch urdf_tutorial rviz.launch.py
+
+Po zatwierdzeniu tej komendy klawiszem Enter powinno otworzyć się nowe okno programu RViz
+
+W zależności od tego, czy chcemy uruchomić robota z nieruchomymi stawami, czy ruchomymi kolejno otwieramy nowe okno terminala  i wykonujemy
+komendy wywołujące robota z nieruchomymi stawami:
+
+> source install/setup.bash <br>
 > ros2 launch urdf_tutorial demo.launch.py
 
-komenda wywołująca robota z ruchomymi stawami:
+komendy wywołujące robota z ruchomymi stawami:
 
+> source install/setup.bash <br>
 > ros2 launch urdf_tutorial demomove.launch.py
 
-operacje te można wyłączać za pomocą skrótu klawiszowego ctrl+C i włączać kolejno po sobie
-Następnie w celu wizualizacji zaprojektowanego robota w programie RViz należy otworzyć nowe okno terminala i wpisać komendę:
-
-> rviz2 -d ~/{katalog roboczy}/install/urdf_tutorial/share/urdf_tutorial/r2d2.rviz
-
-Po zatwierdzeniu tej komendy klawiszem Enter powinno otworzyć się nowe okno programu RViz z robotem wywołanym za pomocą odpowiedniej komendy ros2 launch ...
+Po zatwierdzeniu tych komend klaiwszem Enter robot powinien być widoczny w programie RViz, operacje te można wyłączać za pomocą skrótu klawiszowego ctrl+C i włączać kolejno po sobie
 
 ### Przebieg testów
 
