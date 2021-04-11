@@ -1,6 +1,6 @@
 ### Cel zadania
 
-Celem zadania nr2 było zamodelowanie i wizualizacja robota o zadanych parametrach DH.
+Celem zadania nr 2 było zamodelowanie i wizualizacja robota o zadanych parametrach DH.
 
 ### Ogólna struktura pakietu
 W ramach zadania laboratoryjnego nr 2 stworzyłyśmy pakiet urdf_tutorial. W pakiecie znajdują się: 
