@@ -36,7 +36,7 @@ Po zatwierdzeniu tej komendy klawiszem Enter powinno otworzyć się nowe okno pr
 
 ### Przebieg testów
 
-Wykonane przez nas testy polegały na przykładaniu do skonstruowanego robota w szczególności do jego poszczególnych członów sił o różnych wartościach, także okresowo zmiennych. Kolejnym etap testowania modelu stworzonego robota było zmienianie jego parametrów w macierzy jednorodnej znajdującej się w pliku dh.json. Polegało to na zmianie długości poszczególnych członów robota i sprawdzanie, czy robot nadal będzie poruszał się zgodnie z oczekiwaniami. Ostatnim testem weryfikującym poprawność mechanizmu komunikacji było sprawdzenie grafu węzłów i tematów na jakich one publikują wiadomość przy użyciu programu rqt.
+Wykonane przez nas testy polegały na przykładaniu do skonstruowanego robota w szczególności do jego poszczególnych członów sił o różnych wartościach, także okresowo zmiennych. Kolejnym etap testowania modelu stworzonego robota było zmienianie jego parametrów w macierzy jednorodnej znajdującej się w pliku dh.json. Polegało to na zmianie długości poszczególnych członów robota i sprawdzanie, czy robot nadal będzie poruszał się zgodnie z oczekiwaniami. Ostatnim testem weryfikującym poprawność działania mechanizmu komunikacji było sprawdzenie grafu węzłów i tematów na jakich one publikują wiadomość przy użyciu programu rqt.
 
 ### Opis struktury systemu wraz z użytymi mechanizmami komunikacji (UPDATE)
 
