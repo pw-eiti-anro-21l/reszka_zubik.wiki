@@ -2,7 +2,7 @@ W ramach repozytorium na serwerze GitHub z własnym pakietem dodajemy wiki z opi
 Dodatkowo tradycyjnie schemat i opis struktury systemu wraz z użytymi mechanizmami komunikacji oraz schemat struktury manipulatora zawartej w plikach URDF.
 Dokumentację uzupełniamy opisem testów. Właściwe jest użycie m.in. narzędzi takich jak rqt_plot do utworzenia wykresów przebiegów zmiennych na kanałach komunikacyjnych np. JointState, czy też tf. 
 
-###Cel zadania
+### Cel zadania
 
 Celem zadania nr2 było zamodelowanie i wizualizacja robota o zadanych parametrach DH.
 
