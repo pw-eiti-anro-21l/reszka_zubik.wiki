@@ -1,6 +1,9 @@
 W ramach repozytorium na serwerze GitHub z własnym pakietem dodajemy wiki z opisem plików źródłowych, instrukcją jak uruchomić system opisany w pliku roslaunch oraz przebiegiem testów.
 Dodatkowo tradycyjnie schemat i opis struktury systemu wraz z użytymi mechanizmami komunikacji oraz schemat struktury manipulatora zawartej w plikach URDF.
 Dokumentację uzupełniamy opisem testów. Właściwe jest użycie m.in. narzędzi takich jak rqt_plot do utworzenia wykresów przebiegów zmiennych na kanałach komunikacyjnych np. JointState, czy też tf. 
+###Cel zadania
+
+Celem zadania nr2 było zamodelowanie i wizualizacja robota o zadanych parametrach DH.
 
 ### Ogólna struktura pakietu
 W ramach zadania laboratoryjnego nr 2 stworzyłyśmy pakiet urdf_tutorial. W pakiecie znajdują się: 
