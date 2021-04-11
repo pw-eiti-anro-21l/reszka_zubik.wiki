@@ -52,3 +52,6 @@ Budowa robota zdefiniowana jest poprzez macierz DH umieszczoną w pliku _dh.json
 
 ### Struktura komunikacji
 
+![rqt_2](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/1fdd82c116ec386dd59c3bd1221c5286d6c2a3ad/wiki_images/rqt_lab2.png)
+
+Węzeł _state_publisher_ publikuje na temacie _joint_state_ informacje o położeniu stawów. _robot_state_publisher_ subskrybuje temat _joint_state_ i nadaje również na tematy _tf_ i _robot_description_.
