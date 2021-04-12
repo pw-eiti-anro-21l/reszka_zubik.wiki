@@ -2,6 +2,8 @@
 
 Celem zadania nr 2 było zamodelowanie i wizualizacja robota o zadanych parametrach DH.
 
+![](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/main/wiki_images/DH.png)
+
 ### Ogólna struktura pakietu
 W ramach zadania laboratoryjnego nr 2 stworzyłyśmy pakiet urdf_lab2. W pakiecie znajdują się: 
 * folder launch, w którym utorzyłyśmy trzy pliki roslaunch odpowiadające kolejno demo.launch.py za uruchomienie robota z nieruchomymi stawami, demomove.launch.py za uruchomienie robota z ruchomymi stawami i rviz.launch.py za uruchamianie programu RViz
