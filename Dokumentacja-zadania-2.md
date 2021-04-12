@@ -49,9 +49,11 @@ Manipulator składa się z podstawy _base_, jest ona cylindrem o wysokości 1.2,
 
 Statyczny:
 
+![demo](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/c075e216d51b5a9d002d1830f4fb1c884722ddff/wiki_images/demo.jpeg)
 
 W ruchu:
 
+![demomove](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/154ca9741aaefc1924e9db7608d9ecf6c64695e7/wiki_images/demomove.jpeg)
 
 ### Parametry robota
 
