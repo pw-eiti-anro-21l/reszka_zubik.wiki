@@ -45,6 +45,14 @@ Wykonane przez nas testy polegały na przykładaniu do skonstruowanego robota, w
 Manipulator składa się z podstawy _base_, jest ona cylindrem o wysokości 1.2, na którego szczycie znajduje się staw _arm1connect_. Staw _arm1connect_ jest typu _continous_ (może się obrać wokół osi z/pionowej o 360 stopni), staw ten łączy podstawę robota z jego pierwszym członem nazwanym _arm1_. Człon _arm1_ jest prostopadłościanem o długości zdefiniowanej w macierzy jednorodnej jako a1. Na końcu członu _arm1_ znajduje się staw _arm2connect_, jest to staw typu _revolute_, czyli w przeciwieństwie do stawu _amr1connect_ może się on obracać wokół osi z/pionowej w pewnym zakresie kątów przyjętych jako ok 10-350 stopni. Staw ten łączy człon _arm1_ z członem _arm2_, który jest prostopadłościanem o długości zdefiniowanej w macierzy jednorodnej jako a2. Na końcu członu _arm2_ znajduje się staw _wristconnect_, jest to staw typu _prismatic_, poruszający góra/dół wzdłuż osi z/pionowej. Staw łączy ze sobą człony _arm2_ i _wrist_ i ma ograniczenia związane z długością kolejnego członu _wrist_ - może poruszyć się dokładnie o połowę tego członu w górę jak i w dół. Długość członu _wrist_ jest zdefiniowana w macierzy jednorodnej jako d3. Na końcu człony _wrist_ znajduje się staw _end_, jest on stawem nieruchomym łączącym człon _wrist_ z członem _gripper_. Człon _gripper_ jest narzędziem bez wewnętrznych stopni swobody robota.
 
 
+### Wygląd robota
+
+Statyczny:
+
+
+W ruchu:
+
+
 ### Parametry robota
 
 Budowa robota zdefiniowana jest poprzez macierz DH umieszczoną w pliku _dh.json_. Dane konwertowane są do opisu _rpy, xyz,_ tak jak wymaga tego format _urdf_, a następnie wczytywane do pliku _dh.yaml_. Zawartość pliku zostaje sprametryzowana oraz zinterpretowana przez xacro, które generuje końcową wersję pliku _urdf_.
