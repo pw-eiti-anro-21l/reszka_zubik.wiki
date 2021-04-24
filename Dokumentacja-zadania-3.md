@@ -2,6 +2,10 @@
 
 Celem zadania laboratoryjnego lab2 było stworzenie dwóch węzłów NON_KDL i KDL, które będą rozwiązywały zadanie prostej kinematyki dla skonstruowanego manipulatora.
 
+## Zdjęcie z programu RViz
+
+![non_kdl_manip](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/main/wiki_images/nonkdl_manip.png)
+
 ## Uruchamianie węzła nonkdl_dkin
 
 Żeby uruchomić węzeł odpowiadający za analityczne rozwiązywanie zadania prostej kinematyki dla manipulatora należy pobrać pakiet urdf_lab3 z repozytorium. W katalogu roboczym należy zbudować ten pakiet przy użyciu komendy:
