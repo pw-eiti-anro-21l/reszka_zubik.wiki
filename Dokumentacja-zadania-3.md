@@ -6,6 +6,13 @@ Celem zadania laboratoryjnego 3. było stworzenie dwóch węzłów NON_KDL i KDL
 
 ![non_kdl_manip](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/main/wiki_images/nonkdl_manip.png)
 
+
+## Przygotowanie środowiska
+
+Wymagana jest biblioteka PyKDL. Można ją zainstalować poniższą komendą:
+
+>sudo apt-get install python3-pykdl
+
 ## Uruchamianie węzła nonkdl_dkin
 
 Żeby uruchomić węzeł odpowiadający za analityczne rozwiązywanie zadania prostej kinematyki dla manipulatora należy pobrać pakiet urdf_lab3 z repozytorium. W katalogu roboczym należy zbudować ten pakiet przy użyciu komendy:
@@ -38,7 +45,7 @@ Aby włączyć program RViz należy otworzyć nowe okno terminala i wpisać kome
 > source install/setup.bash <br>
 > ros2 launch urdf_lab3 rviz.launch.py
 
-W programie należy nacisnąć znajdujący się w lewym dolnym rogu klawisz Add i wybrać z listy Pose, a następnie wybrać topic /pose_stamped_nonkdl
+W programie należy nacisnąć znajdujący się w lewym dolnym rogu klawisz Add i wybrać z listy Pose, a następnie wybrać topic /pose_stamped_nonkdl (dla węzła NON_KDL) lub /pose_stamped_kdl (dla węzła KDL)
 
 Po wykonaniu opisanych kroków w programie RViz będzie wyświetlała się strzałka symbolizująca rozwiązanie prostej kinematyki robota.
 
