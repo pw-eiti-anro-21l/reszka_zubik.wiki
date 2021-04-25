@@ -1,6 +1,6 @@
 ## Cel zadania
 
-Celem zadania laboratoryjnego lab2 było stworzenie dwóch węzłów NON_KDL i KDL, które będą rozwiązywały zadanie prostej kinematyki dla skonstruowanego manipulatora.
+Celem zadania laboratoryjnego 3. było stworzenie dwóch węzłów NON_KDL i KDL, które będą rozwiązywały zadanie prostej kinematyki dla skonstruowanego manipulatora.
 
 ## Zdjęcie z programu RViz
 
@@ -20,17 +20,25 @@ Następnie użyć poniższej komendy, żeby włączyć węzeł odpowiadający za
 
 > ros2 launch urdf_lab3 demomove.launch.py
 
-Aby włączyć węceł nonkdl_dkin  w nowym oknie terminala należy wpisać komendy:
+Aby włączyć węzeł nonkdl_dkin należy wpisać komendy w nowym oknie terminala:
 
 > source install/setup.bash <br>
 > ros2 launch urdf_lab3 non_kdl.launch.py
 
-Aby włączyć program ArVIZ należy otworzyć  nowe okno terminala i wpisać komendy:
+Aby włączyć węzeł kdl_dkin postępowanie jest analogiczne.
+
+W nowym oknie terminala należy użyć komend:
+
+> source install/setup.bash <br>
+> ros2 launch urdf_lab3 kdl.launch.py
+
+
+Aby włączyć program RViz należy otworzyć nowe okno terminala i wpisać komendy:
 
 > source install/setup.bash <br>
 > ros2 launch urdf_lab3 rviz.launch.py
 
-W porgramie należy nacisnąć znajdujący się w lewym dolnym rogu klawisz Add i wybrać z listy Pose, a następnie wybrać topic /pose_stamped_nonkdl
+W programie należy nacisnąć znajdujący się w lewym dolnym rogu klawisz Add i wybrać z listy Pose, a następnie wybrać topic /pose_stamped_nonkdl
 
 Po wykonaniu opisanych kroków w programie RViz będzie wyświetlała się strzałka symbolizująca rozwiązanie prostej kinematyki robota.
 
@@ -39,6 +47,11 @@ Po wykonaniu opisanych kroków w programie RViz będzie wyświetlała się strza
 Dla węzła non_kdl
 
 ![non_kdl](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/main/wiki_images/nonkdl.png)
+
+
+Dla węzła kdl
+
+[...]
 
 ## Opis struktury komunikacji
 
