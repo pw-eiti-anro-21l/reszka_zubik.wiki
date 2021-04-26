@@ -2,11 +2,6 @@
 
 Celem zadania laboratoryjnego 3. było stworzenie dwóch węzłów NON_KDL i KDL, które będą rozwiązywały zadanie prostej kinematyki dla skonstruowanego manipulatora.
 
-## Zdjęcie z programu RViz
-
-![non_kdl_manip](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/main/wiki_images/nonkdl_manip.png)
-
-
 ## Przygotowanie środowiska
 
 Wymagana jest biblioteka PyKDL. Można ją zainstalować poniższą komendą:
