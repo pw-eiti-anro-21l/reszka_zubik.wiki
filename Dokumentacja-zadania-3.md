@@ -51,15 +51,35 @@ Po wykonaniu opisanych kroków w programie RViz będzie wyświetlała się strza
 
 ## Struktura mechanizmu komunikacji
 
-Dla węzła non_kdl
+Dla węzła non_kdl:
 
 ![non_kdl](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/main/wiki_images/nonkdl.png)
 
 
-Dla węzła kdl
+Dla węzła kdl:
 
-[...]
+![kdl_lab3](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/main/wiki_images/kdl_lab3.png)
+
+
+Dla obu węzłów jednocześnie:
+
+
+![nonkdl_kdl](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/main/wiki_images/kdl_nonkdl_lab3.png)
+
 
 ## Opis struktury komunikacji
 
 Jak widać na wyżej załączonych grafach stworzony w tym zadaniu węzeł non_kdl i kdl nasłuchują widomości wysyłane przez węzeł state_publisher na kanale joint_states i na podstawie pozyskanych informacji rozwiązują zadanie prostej kinematyki. Następnie wysyłają na temacie pose_stamped_nonkdl do RViza widomości o końcowym wyniku, które wyświetlają się w postaci strzałki.
+
+
+## Wyniki
+
+### NON_KDL:
+
+![non_kdl_manip](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/main/wiki_images/nonkdl_manip.png)
+
+### KDL:
+
+![non_kdl_manip](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/main/wiki_images/Zrzut%20ekranu%202021-04-26%20o%2009.07.11.png)
+
+W przypadku wyników obliczanych metodą PyKDL występuje przesunięcie między pozycją strzałki, a końcówką. Kąt jest zgodny.
