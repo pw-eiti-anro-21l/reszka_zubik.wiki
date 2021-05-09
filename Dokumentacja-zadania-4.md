@@ -1,6 +1,10 @@
 ## Cel zadania
 
-Celem zadania laboratoryjnego 4. była interpolacja trajektorii przegubów robota na podstawie podanych parametrów.
+Celem zadania laboratoryjnego nr 4 była interpolacja trajektorii przegubów robota na podstawie podanych parametrów.
+
+![jint_rviz](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/main/wiki_images/anro_jint_rviz.png)
+
+Widok interpolacji w programie RViz
 
 ## Uruchomienie
 
@@ -28,8 +32,8 @@ W nowym oknie terminala wpisujemy komendy:
 
 > . install/setup.bash
 
-> ros2 run urdf_lab4 jint_service
-**??**
+> ros2 run urdf_lab4 jint
+
 
 Otwieramy kolejne okno terminala w celu uruchomienia klienta **_jint_client_**.
 
@@ -57,10 +61,31 @@ Gdzie:
 
 Po kliknięciu przycisku _Enter_, robot zacznie się poruszać do celu po wybranym typie trajektorii.
 
+## Interpolacja liniowa
 
+![](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/main/wiki_images/interpolacja_lin.png)
+
+L(x) - uzyskana trajektoria <br>
+(x0,y0) - punkt początkowy <br>
+(x1,y1) - punkt końcowy
+
+## Interpolacja wielomianowa wielomianem 3-ego stopnia
+
+![](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/main/wiki_images/interpolacja_poly1.png) <br>
+![](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/main/wiki_images/interpolacja_poly2png.png)
+
+Podane współczynniki uzyskuje się rozwiązując układ równań wynikający z warunków granicznych.
 ## Struktura mechanizmu komunikacji
+![struct](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/main/wiki_images/anro_jint_struct.png)
+
+W tym zadaniu komunikację oparłyśmy na mechanizmie serwis-klient. 
 
 
+## Wykresy trajektorii interpolatorów
+![jint_lin](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/main/wiki_images/anro_lin.png)
+![jint_poly](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/main/wiki_images/anro_poly.png)
+
+Jak widać interpolator liniowy liniowo interpoluje pozycje stawów, natomiast interpolacja wielomianem trzeciego stopnia daje łagodniejszą trajektorię.
 
 
 
