@@ -1,3 +1,5 @@
+## JINT
+
 ## Cel zadania
 
 Celem zadania laboratoryjnego nr 4 była interpolacja trajektorii przegubów robota na podstawie podanych parametrów.
@@ -56,7 +58,7 @@ Gdzie:
 
 **sample_time** - czas próbkowania
 
-**type** - typ interpolacji ("linear" - liniowa, [...])
+**type** - typ interpolacji ("linear" - liniowa, "polynomial" - wielomianowa)
 
 
 Po kliknięciu przycisku _Enter_, robot zacznie się poruszać do celu po wybranym typie trajektorii.
@@ -88,7 +90,38 @@ W tym zadaniu komunikację oparłyśmy na mechanizmie serwis-klient.
 Jak widać interpolator liniowy liniowo interpoluje pozycje stawów, natomiast interpolacja wielomianem trzeciego stopnia daje łagodniejszą trajektorię.
 
 
+# LAB4 - OINT
 
+Należy użyć poniższej komendy, aby uruchomić węzły _**tf2_ros**_ i _**rviz2**_:
+
+> ros2 launch urdf_lab4 oint.launch.py
+
+Powinno otworzyć się okno programu RViz, a w nim układ współrzędnych.
+
+### Interpolacja
+
+W celu zadania ruchu poprzez interpolację liniową należy uruchomić service _**oint**_.
+
+W nowym oknie terminala wpisujemy komendy:
+
+> . install/setup.bash
+
+> ros2 run urdf_lab4 oint
+
+Otwieramy kolejne okno terminala w celu uruchomienia klienta **_oint_client_**.
+
+Komendy:
+
+> . install/setup.bash
+
+> ros2 run urdf_lab4 oint_client 
+"**_x_**" "**_y_**" "**_z_**" "**_r_**" "**_p_**" "**_ya_**" "**_time_**" "**_sample_time_**" "**_type_**"
+
+## Struktura mechanizmu komunikacji
+
+
+
+## Wykresy trajektorii xyz oraz rpy
 
 
 
