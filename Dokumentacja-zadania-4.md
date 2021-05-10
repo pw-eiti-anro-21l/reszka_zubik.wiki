@@ -121,11 +121,15 @@ Komendy:
 
 Przesunięcie xyz:
 
+
 ![](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/c874ee6fafc7c301fc3788126d24ed4d0ffc3846/wiki_images/onit_mn.png)
+
+
 
 ## Struktura mechanizmu komunikacji
 
-![](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/53f61e2e33761f442399fdf6e937109bf4a4e291/wiki_images/oint_rqt.png)
+
+![](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/6992d5e11945d0ebd19bd02ea0fd5ff7eb9d28d4/wiki_images/oint_rqt.png)
 
 
 ## Wykresy trajektorii xyz oraz rpy
