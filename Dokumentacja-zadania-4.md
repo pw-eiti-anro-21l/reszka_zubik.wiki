@@ -137,7 +137,8 @@ Przesunięcie xyz:
 
 XYZ
 
-![](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/485df28039cfa39b1838d718765ac37b14e57b7c/wiki_images/oint_xyz_plot.png)
+![](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/6c5fbcd6094632144dcc4291215443acd42489de/wiki_images/onit_xyz_plot.png)
 
+RPY
 
-
+![](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/6c5fbcd6094632144dcc4291215443acd42489de/wiki_images/oint_rqt_plot.png)
