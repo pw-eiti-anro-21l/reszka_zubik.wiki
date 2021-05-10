@@ -117,19 +117,20 @@ Komendy:
 > ros2 run urdf_lab4 oint_client 
 "**_x_**" "**_y_**" "**_z_**" "**_r_**" "**_p_**" "**_ya_**" "**_time_**" "**_sample_time_**" "**_type_**"
 
-## Działanie programu
-
-Przesunięcie xyz:
-
-
-![](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/c874ee6fafc7c301fc3788126d24ed4d0ffc3846/wiki_images/onit_mn.png)
-
-
 
 ## Struktura mechanizmu komunikacji
 
 
 ![](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/6992d5e11945d0ebd19bd02ea0fd5ff7eb9d28d4/wiki_images/oint_rqt.png)
+
+## Działanie programu
+
+Przesunięcie xyz:
+
+
+![](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/485df28039cfa39b1838d718765ac37b14e57b7c/wiki_images/onit_mn.png)
+
+
 
 
 ## Wykresy trajektorii xyz oraz rpy
