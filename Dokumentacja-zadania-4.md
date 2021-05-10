@@ -119,11 +119,10 @@ Komendy:
 
 ## Struktura mechanizmu komunikacji
 
+![](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/53f61e2e33761f442399fdf6e937109bf4a4e291/wiki_images/oint_rqt.png)
 
 
 ## Wykresy trajektorii xyz oraz rpy
-
-
 
 
 
