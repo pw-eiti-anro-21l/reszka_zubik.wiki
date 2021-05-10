@@ -121,7 +121,7 @@ Komendy:
 
 Przesunięcie xyz:
 
-![](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/c874ee6fafc7c301fc3788126d24ed4d0ffc3846/wiki_images/oint_xyz.png)
+![](https://github.com/pw-eiti-anro-21l/reszka_zubik/blob/c874ee6fafc7c301fc3788126d24ed4d0ffc3846/wiki_images/onit_mn.png)
 
 ## Struktura mechanizmu komunikacji
 
